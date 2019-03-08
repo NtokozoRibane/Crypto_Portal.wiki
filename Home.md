@@ -5,10 +5,18 @@ Welcome to the Crypto_Portal wiki!
 ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/SoftwareArchitectur.JPG)
 
 ## Sprint 1 description of the subsections
-### Activity Diagram showing atcions where user interacts with software
+### * Activity Diagram showing atcions where user interacts with software
 
 ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/ActivityDiagram.JPG)
 
-### Class diagram showing the objects w will use
+### * Use case Diagram showing how user interacts with software
+
+ 
+
+### * Class diagram showing the objects we will use
+
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/ClassDiagram.JPG)
+
+
 
 
