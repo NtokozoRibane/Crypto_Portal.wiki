@@ -3,7 +3,7 @@
 ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/SoftwareArchitectur.JPG)
 
 ## Sprint 1 Description of the Software's subsections
-### * Activity Diagram showing atcions where user interacts with software
+### * Activity Diagram showing actions where user interacts with software
 
 ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/ActivityDiagram.JPG)
 
@@ -13,7 +13,7 @@
 
 ### * Class diagram showing the objects we will use
 
-![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/ClassDiagram.JPG)
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Class%20Diagram.jpg)
 
 
 
