@@ -1,4 +1,18 @@
-The Application we are developing is **Crypto currency manager**. 
+## Software Architecture and Design High level overview
 
-It allows users to create a profile which can hold multiple crypto currencies in things called wallets. Within each wallet the user can Encrypt their crypto tokens, Decrypt their crypto tokens, View their currencies value against the Dollar and view any trades that are available. 
-  I
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/SoftwareArchitectur.JPG)
+
+## Description of the Software's subsections
+### * Activity Diagram showing actions where user interacts with software
+
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/ActivityDiagram.JPG)
+
+### * Use case Diagram showing how user interacts with software
+
+ ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/UseCaseDiagram.JPG)
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Use%20Case%20Diagram(1).jpg)
+
+### * Class diagram showing the objects we will use
+
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Class%20Diagram.jpg)
+
