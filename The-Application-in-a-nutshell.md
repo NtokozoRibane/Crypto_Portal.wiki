@@ -9,6 +9,7 @@
 
 ### * Use case Diagram showing how user interacts with software
 
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Use%20Case%20Diagram.jpg)
  ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/UseCaseDiagram.JPG)
 ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Use%20Case%20Diagram(1).jpg)
 
