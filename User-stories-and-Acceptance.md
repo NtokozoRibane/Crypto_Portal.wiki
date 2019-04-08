@@ -10,9 +10,6 @@ As a new user I must be able to create a portfolio so that I may be able to use 
 ### Acceptance Test
 The application allows me to login and update my details e.g Name.
 
-### User story - Portfolio creation
-As a new user I must be able to create a portfolio so that I could be able to use the application.
-
 ### Acceptance Test
 The user must be able to update their profile.
 
