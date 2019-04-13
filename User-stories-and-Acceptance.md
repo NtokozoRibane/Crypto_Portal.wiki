@@ -1,20 +1,29 @@
-### User story - Signing up and signing in
-Given that the user has fully installed the system, they must be able to open it on a desktop so they can Sign in or Sign up.
+### User story - Open Software 
+Given that the I am a user who has fully installed the system, I must be able to open the Software on a desktop so I can Sign in or Sign up.
+
+### Acceptance Test
+The Software's home page with the Sign up and Sign in buttons appears when the main file is run. 
+
+### User story - Signing up 
+As new user, I must be able to create a portfolio so that I am be able to use the software's functionality.
 
 ### Acceptance test
-The user is able to see either the sign in or sign up page when running the software.
+The user is able to view their portfolio after they have Signed Up.
 
-### User story - Portfolio creation
-As a new user I must be able to create a portfolio so that I may be able to use the application.
+### User story - Signing in
+A user that already has portfolio, I should be able to log in to my portfolio in order manage all my portfolio details or use the Software's other functionality.
+
+### Acceptance test
+After the user has signed in they are able to use the Software's functionality.
+
+### User story - Portfolio update
+As a user with a portfolio, I should be able to change attribute values in my profile when required in order to update my profile.
 
 ### Acceptance Test
-The application allows me to login and update my details e.g Name.
-
-### Acceptance Test
-The user must be able to update their profile.
+The application allows me to login and update my details e.g Name and later view the updates made.
 
 ### User story - Wallet update
-As a user with a profile and Crypto tokens I must be able to update the value of each wallet.
+As user with a profile and Crypto tokens assigned to me, I must be able to update the value of each wallet in order to keep track of my currency.
 
 ### Acceptance Test
 Once any change has been made to the wallet, the user must be able to see it.
