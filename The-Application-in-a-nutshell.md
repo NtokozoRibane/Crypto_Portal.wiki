@@ -5,7 +5,6 @@
 ## Description of the Software's subsections
 ### * Activity Diagram showing actions where user interacts with software
 
-![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/ActivityDiagram.JPG)
 ![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Untitled%20Diagram.jpg)
 
 ### * Use case Diagram showing how user interacts with software
