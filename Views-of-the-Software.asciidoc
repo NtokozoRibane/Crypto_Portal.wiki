@@ -1,6 +1,6 @@
 ## Deployment View
 
-image::https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/DD.JPG[ ]
+image::https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/DeploymentDiagram.png[ ]
 
 
 ## Logical View
