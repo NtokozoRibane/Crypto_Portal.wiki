@@ -27,3 +27,15 @@ As user with a profile and Crypto tokens assigned to me, I must be able to updat
 
 ### Acceptance Test
 Once any change has been made to the wallet, the user must be able to see it.
+
+### User story - Token encryption
+As a user I can encrypt my tokens using a unique encryption key so that I can protect my tokens.
+
+### Acceptance Test
+The user must get an encrypted string different from the original token string.
+
+### User story - Token decryption
+As a user I can decrypt my crypto tokens so I can get my original token string.
+
+### Acceptance Test
+The user must get the original token string.
