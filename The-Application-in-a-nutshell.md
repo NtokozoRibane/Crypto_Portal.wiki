@@ -20,5 +20,5 @@ The user opens the software, if they already have a portfolio, they sign in, if 
 
 ### * Class diagram showing the objects we will use
 
-![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Class%20Diagram.jpg)
+![ ](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Class.PNG)
 
