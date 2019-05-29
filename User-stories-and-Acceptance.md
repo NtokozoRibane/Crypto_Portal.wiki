@@ -39,3 +39,16 @@ As a user I can decrypt my crypto tokens so I can get my original token string.
 
 ### Acceptance Test
 The user must get the original token string.
+
+### User story - View Token Value
+As a user I can View the value of my token in USD
+
+### Acceptance Test
+Value of crypto currency token is assigned to USD currency equivalent
+
+### User story - View Trade
+User must be able to view the list of trades related to their token
+
+### Acceptance Test
+
+
