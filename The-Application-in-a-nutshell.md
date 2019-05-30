@@ -10,7 +10,7 @@ The user opens the software, if they already have a portfolio, they sign in, if 
 
 ### * Use case Diagram showing how user interacts with software
 
-![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Use%20Case%20Diagram.jpg)
+![](https://github.com/NtokozoRibane/Crypto_Portal/blob/master/Images/Use%20Case%20Diagram%20(1).jpg)
 - When a user signs up, the software confirms the password and displays an error message only if the password is incorrect.
 - When a user signs in, the software verifies the password and displays an error message only if the password is incorrect.
 - A user can view their profile. The software lets the user edit their profile only if they choose to. The software also lets the user add tokens only if they want to.
